@@ -1,0 +1,105 @@
+/* ── Rewards page ────────────────────────────────────────────────────────── */
+.rewards-balance {
+  background: linear-gradient(135deg, rgba(124,111,247,0.15), rgba(192,132,252,0.1));
+  border: 1px solid rgba(124, 111, 247, 0.3);
+  border-radius: 14px;
+  padding: 16px 20px;
+  margin-bottom: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rewards-balance__label {
+  font-size: 12px;
+  color: #888;
+  margin: 0;
+}
+
+.rewards-balance__amount {
+  font-family: 'Syne', sans-serif;
+  font-size: 28px;
+  font-weight: 800;
+  margin: 4px 0 0;
+  color: #f0ecff;
+}
+
+.rewards-balance__unit { font-size: 14px; color: #888; font-weight: 400; }
+.rewards-balance__icon { font-size: 40px; }
+
+/* ── Reward card grid ────────────────────────────────────────────────────── */
+.rewards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.reward-card {
+  background: #16161f;
+  border-radius: 14px;
+  padding: 18px;
+  /* border color is set inline based on state */
+}
+
+.reward-card--redeemed { opacity: 0.7; }
+
+.reward-card__icon     { font-size: 28px; margin-bottom: 10px; }
+.reward-card__category { font-size: 11px; font-weight: 600; margin-bottom: 4px; }
+.reward-card__title    {
+  font-family: 'Syne', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: #f0ecff;
+  margin: 0 0 2px;
+}
+.reward-card__value    { font-size: 13px; color: #888; margin: 0 0 14px; }
+
+.reward-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.reward-card__pts { font-size: 13px; font-weight: 700; }
+.reward-card__pts--available { color: #a78bfa; }
+.reward-card__pts--locked    { color: #555; }
+
+.reward-card__redeem-btn {
+  padding: 7px 14px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 600;
+  border: none;
+}
+
+.reward-card__redeem-btn--redeemed {
+  background: #1a3a1a;
+  color: #4ade80;
+  cursor: not-allowed;
+}
+
+.reward-card__redeem-btn--available {
+  background: linear-gradient(135deg, #7c6ff7, #c084fc);
+  color: #fff;
+  cursor: pointer;
+}
+
+.reward-card__redeem-btn--locked {
+  background: #1e1e2a;
+  color: #444;
+  cursor: not-allowed;
+}
+
+/* Progress bar shown when locked */
+.reward-card__progress-track {
+  margin-top: 8px;
+  height: 3px;
+  background: #1e1e2a;
+  border-radius: 99px;
+}
+
+.reward-card__progress-fill {
+  height: 100%;
+  background: #7c6ff7;
+  border-radius: 99px;
+}

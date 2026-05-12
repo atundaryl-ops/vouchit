@@ -1,0 +1,99 @@
+/* ── Survey list ─────────────────────────────────────────────────────────── */
+.survey-card {
+  background: #16161f;
+  border: 1px solid #2a2a3a;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 14px;
+  transition: border-color 0.2s;
+}
+
+.survey-card__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.survey-card__category-badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 99px;
+  margin-bottom: 8px;
+  display: inline-block;
+  /* color and background are set inline from CATEGORY_COLORS */
+}
+
+.survey-card__title {
+  font-family: 'Syne', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  margin: 6px 0 0;
+  color: #f0ecff;
+}
+
+.survey-card__points-value {
+  font-family: 'Syne', sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  color: #a78bfa;
+  text-align: right;
+}
+
+.survey-card__points-label { font-size: 11px; color: #555; }
+
+.survey-card__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.survey-card__meta {
+  display: flex;
+  gap: 16px;
+  font-size: 12px;
+  color: #666;
+}
+
+.survey-card__start-btn {
+  padding: 9px 20px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #7c6ff7, #c084fc);
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* ── Completed list ──────────────────────────────────────────────────────── */
+.completed-section { margin-top: 24px; }
+.completed-section__label { font-size: 13px; color: #555; margin-bottom: 12px; }
+
+.completed-item {
+  background: #111118;
+  border: 1px solid #1e1e2a;
+  border-radius: 14px;
+  padding: 16px 20px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  opacity: 0.7;
+  font-size: 14px;
+  color: #666;
+}
+
+.completed-item__check { font-size: 12px; color: #4ade80; }
+
+/* ── Empty state ─────────────────────────────────────────────────────────── */
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #555;
+}
+
+.empty-state__icon  { font-size: 48px; margin-bottom: 16px; }
+.empty-state__title { font-size: 16px; font-weight: 600; color: #888; }
+.empty-state__sub   { font-size: 13px; margin-top: 6px; }
